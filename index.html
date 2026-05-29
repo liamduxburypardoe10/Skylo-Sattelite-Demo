@@ -1,0 +1,151 @@
+<!doctype html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Satellite">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+  <title>Satellite</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: F2F2F7_1;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", Arial, sans-serif;
+      color: #111;
+    }
+
+    .page {
+      max-width: 430px;
+      margin: 0 auto;
+      min-height: 100vh;
+      padding: 58px 18px 30px;
+      box-sizing: border-box;
+    }
+
+    .back {
+      color: 007AFF_1;
+      font-size: 17px;
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      font-size: 34px;
+      margin: 0 0 24px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    .section-title {
+      color: 6D6D72_1;
+      font-size: 13px;
+      text-transform: uppercase;
+      margin: 22px 0 8px 14px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 16px;
+      font-size: 17px;
+      border-bottom: 1px solid E5E5EA_1;
+    }
+
+    .row:last-child {
+      border-bottom: none;
+    }
+
+    .subtext {
+      color: 6D6D72_1;
+      font-size: 13px;
+      line-height: 1.35;
+      margin: 8px 14px 0;
+    }
+
+    .toggle {
+      width: 51px;
+      height: 31px;
+      background: E9E9EA_1;
+      border-radius: 999px;
+      position: relative;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .toggle::after {
+      content: "";
+      width: 27px;
+      height: 27px;
+      background: white;
+      border-radius: 50%;
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.25);
+      transition: 0.2s;
+    }
+
+    .toggle.on {
+      background: 34C759_1;
+    }
+
+    .toggle.on::after {
+      left: 22px;
+    }
+
+    .chevron {
+      color: C7C7CC_1;
+      font-size: 22px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <div class="back">‹ Cellular</div>
+
+    <h1>Satellite</h1>
+
+    <div class="section-title">Service</div>
+
+    <div class="card">
+      <div class="row">
+        <span>Satellite Service</span>
+        <div class="toggle" onclick="activate(this)"></div>
+      </div>
+
+      <div class="row">
+        <span>Network</span>
+        <span class="chevron">›</span>
+      </div>
+
+      <div class="row">
+        <span>Emergency SOS via Satellite</span>
+        <span class="chevron">›</span>
+      </div>
+    </div>
+
+    <p class="subtext">
+      Use satellite service when cellular and Wi-Fi networks are unavailable.
+    </p>
+  </div>
+
+  <script>
+    function activate(toggle) {
+      toggle.classList.toggle("on");
+
+      setTimeout(function () {
+        window.location.href = "https://launch-workflow.trulioo.com/6a199e45d4c3c50da81078fb";
+      }, 350);
+    }
+  </script>
+</body>
+</html>
